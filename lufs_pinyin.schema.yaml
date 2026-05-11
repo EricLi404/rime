@@ -119,19 +119,19 @@ speller:
     # - derive/^([bpmfw])eng$/$1ong/ # bpmfw 后接 ong -> bpmfw 后接 eng
 
     # 容错拼写
-    - derive/^([nl])ve$/$1ue/ # nue -> nve, lue -> lve
-    - derive/^([jqxy])u/$1v/ # jv -> ju
+#    - derive/^([nl])ve$/$1ue/ # nue -> nve, lue -> lve
+#    - derive/^([jqxy])u/$1v/ # jv -> ju
     # - derive/un$/uen/ # guen -> gun
     # - derive/ui$/uei/ # guei -> gui
     # - derive/iu$/iou/ # jiou -> jiu
 
     # 按键纠错
-    - derive/([aeiou])ng$/$1gn/ # dagn -> dang
-    - derive/([dtngkhrzcs])o(u|ng)$/$1o/ # zho -> zhong|zhou
-    - derive/ong$/on/ # zhonguo -> zhong guo
-    - derive/ao$/oa/ # hoa -> hao
-    - derive/([iu])a(o|ng?)$/a$1$2/ # tain -> tian
-    - derive/^([csz])h/h$1/ # hc、hs、hz -> ch、sh、zh
+#    - derive/([aeiou])ng$/$1gn/ # dagn -> dang
+#    - derive/([dtngkhrzcs])o(u|ng)$/$1o/ # zho -> zhong|zhou
+#    - derive/ong$/on/ # zhonguo -> zhong guo
+#    - derive/ao$/oa/ # hoa -> hao
+#    - derive/([iu])a(o|ng?)$/a$1$2/ # tain -> tian
+#    - derive/^([csz])h/h$1/ # hc、hs、hz -> ch、sh、zh
 
 translator:
   dictionary: extended
